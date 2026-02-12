@@ -1,0 +1,46 @@
+# Production Requirements - Locked Versions
+# Use this file for production deployment to ensure consistency
+# Install with: pip install -r requirements-lock.txt
+
+# Core data science libraries
+pandas==1.5.3
+numpy==1.24.3
+scipy==1.10.1
+scikit-learn==1.2.2
+
+# Visualization libraries
+matplotlib==3.7.1
+plotly==5.14.1
+seaborn==0.12.2
+kaleido==0.2.1
+
+# Financial data and trading
+yfinance==0.2.18
+ccxt==3.1.30
+backtrader==1.9.78.123
+
+# Causal inference and machine learning
+econml==0.14.1
+networkx==3.1
+
+# API and web requests
+requests==2.31.0
+urllib3==2.0.2
+
+# News and sentiment analysis
+vaderSentiment==3.3.2
+newsapi-python==0.2.7
+
+# Additional utilities
+python-dotenv==1.0.0
+python-dateutil==2.8.2
+tqdm==4.65.0
+joblib==1.2.0
+
+# Optional: For enhanced performance
+numba==0.57.0
+cython==0.29.35
+
+# Note: These exact versions were tested and work together
+# For latest versions, use requirements.txt instead
+

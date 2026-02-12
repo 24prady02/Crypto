@@ -1,0 +1,65 @@
+# Crypto Trading System - Environment Variables Template
+# Copy this file to .env and fill in your API keys
+
+# =======================
+# REQUIRED APIs
+# =======================
+
+# Glassnode API (On-chain data)
+# Get yours at: https://glassnode.com/
+GLASSNODE_API_KEY=
+
+# =======================
+# OPTIONAL APIs
+# =======================
+
+# CoinGecko API (Market data - optional, Yahoo Finance is fallback)
+# Get yours at: https://www.coingecko.com/en/api
+COINGECKO_API_KEY=
+
+# LunarCrush API (Social sentiment - optional)
+# Get yours at: https://lunarcrush.com/
+LUNARCRUSH_API_KEY=
+
+# NewsAPI (General crypto news - optional)
+# Get yours at: https://newsapi.org/
+NEWSAPI_KEY=
+
+# CryptoPanic API (Crypto-specific news - optional)
+# Get yours at: https://cryptopanic.com/developers/api/
+CRYPTOPANIC_API_KEY=
+
+# =======================
+# NOTES
+# =======================
+
+# APIs marked as "optional" have fallback mechanisms:
+# - No Glassnode: Uses synthetic on-chain data
+# - No CoinGecko: Uses Yahoo Finance
+# - No LunarCrush: Uses synthetic sentiment
+# - No NewsAPI/CryptoPanic: Uses demo news data
+
+# The system works WITHOUT any API keys (for testing/learning)
+# For production use, it's recommended to have at least:
+# - Glassnode (for real on-chain data)
+# - One news API (NewsAPI or CryptoPanic)
+
+# FREE TIER LIMITS:
+# - NewsAPI: 100 requests/day
+# - CryptoPanic: 1000 requests/day
+# - CoinGecko: 10-50 calls/minute
+# - Glassnode: Limited (check your plan)
+
+# =======================
+# SETUP INSTRUCTIONS
+# =======================
+
+# 1. Copy this file:
+#    Windows: copy env_template.txt .env
+#    Linux/Mac: cp env_template.txt .env
+
+# 2. Edit .env and add your API keys
+
+# 3. Run the system:
+#    python run_complete_system.py
+

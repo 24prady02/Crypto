@@ -1,0 +1,1894 @@
+{
+  "timestamp": "2025-10-31T04:31:54.041573",
+  "symbols": [
+    "BTC",
+    "ETH",
+    "BNB",
+    "ADA"
+  ],
+  "data_status": {
+    "BNB": {
+      "success": true,
+      "rows": 94,
+      "columns": 26,
+      "has_onchain": true
+    },
+    "ETH": {
+      "success": true,
+      "rows": 94,
+      "columns": 26,
+      "has_onchain": true
+    },
+    "ADA": {
+      "success": true,
+      "rows": 94,
+      "columns": 26,
+      "has_onchain": true
+    },
+    "BTC": {
+      "success": true,
+      "rows": 94,
+      "columns": 29,
+      "has_onchain": true
+    }
+  },
+  "causal_dags": {
+    "BNB": {
+      "success": true,
+      "relationships": 63,
+      "variables": 19
+    },
+    "ETH": {
+      "success": true,
+      "relationships": 52,
+      "variables": 23
+    },
+    "ADA": {
+      "success": true,
+      "relationships": 42,
+      "variables": 23
+    },
+    "BTC": {
+      "success": true,
+      "relationships": 48,
+      "variables": 26
+    }
+  },
+  "predictions": {
+    "BNB": {
+      "1h": {
+        "symbol": "BNB",
+        "current_price": 1102.21826171875,
+        "predicted_price": 1106.0061116443494,
+        "predicted_return": 0.0034365697404548,
+        "prediction_std": 0.0007662150707780967,
+        "confidence": 0.95,
+        "horizon_hours": 1,
+        "causal_features_used": 16,
+        "causal_contributions": [
+          {
+            "feature": "Close",
+            "value": 1102.21826171875,
+            "coefficient": 0.024527500004783414,
+            "importance": 0.024527500004783414,
+            "effect": 1.0353517413662618
+          },
+          {
+            "feature": "Open",
+            "value": 1098.1826171875,
+            "coefficient": -0.02119609161950496,
+            "importance": 0.02119609161950496,
+            "effect": -0.8854892797381018
+          },
+          {
+            "feature": "Low",
+            "value": 1098.1826171875,
+            "coefficient": -0.0026198388590252543,
+            "importance": 0.0026198388590252543,
+            "effect": -0.10815294473030111
+          },
+          {
+            "feature": "ma_50",
+            "value": 1100.0733227539063,
+            "coefficient": -0.0005961173664106047,
+            "importance": 0.0005961173664106047,
+            "effect": -0.055217491447244305
+          },
+          {
+            "feature": "High",
+            "value": 1102.21826171875,
+            "coefficient": 0.0004171821845048197,
+            "importance": 0.0004171821845048197,
+            "effect": 0.017311369776239944
+          },
+          {
+            "feature": "ma_20",
+            "value": 1081.842333984375,
+            "coefficient": -0.00021894949004759015,
+            "importance": 0.00021894949004759015,
+            "effect": -0.010594565282182706
+          },
+          {
+            "feature": "bb_upper",
+            "value": 1107.3947654689152,
+            "coefficient": 0.00020328411459958522,
+            "importance": 0.00020328411459958522,
+            "effect": 0.009140243205479527
+          },
+          {
+            "feature": "bb_middle",
+            "value": 1090.050634765625,
+            "coefficient": 0.0001476266849780323,
+            "importance": 0.0001476266849780323,
+            "effect": 0.006462571817698673
+          },
+          {
+            "feature": "bb_lower",
+            "value": 1072.706504062335,
+            "coefficient": 8.187467227609244e-05,
+            "importance": 8.187467227609244e-05,
+            "effect": 0.0030661666892538015
+          },
+          {
+            "feature": "bb_position",
+            "value": 0.850770735103249,
+            "coefficient": -0.00027563843227852323,
+            "importance": 0.00027563843227852323,
+            "effect": -0.0007895119782174562
+          },
+          {
+            "feature": "rsi_14",
+            "value": 78.87895406212675,
+            "coefficient": 0.00010498494869716143,
+            "importance": 0.00010498494869716143,
+            "effect": 0.0006743696144846287
+          },
+          {
+            "feature": "macd_signal",
+            "value": -4.871810784826838,
+            "coefficient": -0.0005904253786970536,
+            "importance": 0.0005904253786970536,
+            "effect": 0.0006742050633443096
+          },
+          {
+            "feature": "volume_ratio",
+            "value": 1.2416141978490614,
+            "coefficient": -0.00019625441953188404,
+            "importance": 0.00019625441953188404,
+            "effect": -0.00015682979265592347
+          },
+          {
+            "feature": "Volume",
+            "value": 51487488.0,
+            "coefficient": -0.0001244400767762082,
+            "importance": 0.0001244400767762082,
+            "effect": -9.547523585150426e-05
+          },
+          {
+            "feature": "macd",
+            "value": -0.8478389029537539,
+            "coefficient": -0.0005102206448578284,
+            "importance": 0.0005102206448578284,
+            "effect": 8.8918733003424e-05
+          },
+          {
+            "feature": "macd_hist",
+            "value": 4.023971881873084,
+            "coefficient": 1.7002118654786853e-05,
+            "importance": 1.7002118654786853e-05,
+            "effect": 3.160468636794892e-05
+          }
+        ],
+        "method": "Bayesian_Ridge_Regression",
+        "timestamp": "2025-10-31T04:31:59.788308"
+      },
+      "4h": {
+        "symbol": "BNB",
+        "current_price": 1102.21826171875,
+        "predicted_price": 1105.6273266517892,
+        "predicted_return": 0.00309291276640932,
+        "prediction_std": 0.0007662150707780967,
+        "confidence": 0.95,
+        "horizon_hours": 4,
+        "causal_features_used": 16,
+        "causal_contributions": [
+          {
+            "feature": "Close",
+            "value": 1102.21826171875,
+            "coefficient": 0.024527500004783414,
+            "importance": 0.024527500004783414,
+            "effect": 1.0353517413662618
+          },
+          {
+            "feature": "Open",
+            "value": 1098.1826171875,
+            "coefficient": -0.02119609161950496,
+            "importance": 0.02119609161950496,
+            "effect": -0.8854892797381018
+          },
+          {
+            "feature": "Low",
+            "value": 1098.1826171875,
+            "coefficient": -0.0026198388590252543,
+            "importance": 0.0026198388590252543,
+            "effect": -0.10815294473030111
+          },
+          {
+            "feature": "ma_50",
+            "value": 1100.0733227539063,
+            "coefficient": -0.0005961173664106047,
+            "importance": 0.0005961173664106047,
+            "effect": -0.055217491447244305
+          },
+          {
+            "feature": "High",
+            "value": 1102.21826171875,
+            "coefficient": 0.0004171821845048197,
+            "importance": 0.0004171821845048197,
+            "effect": 0.017311369776239944
+          },
+          {
+            "feature": "ma_20",
+            "value": 1081.842333984375,
+            "coefficient": -0.00021894949004759015,
+            "importance": 0.00021894949004759015,
+            "effect": -0.010594565282182706
+          },
+          {
+            "feature": "bb_upper",
+            "value": 1107.3947654689152,
+            "coefficient": 0.00020328411459958522,
+            "importance": 0.00020328411459958522,
+            "effect": 0.009140243205479527
+          },
+          {
+            "feature": "bb_middle",
+            "value": 1090.050634765625,
+            "coefficient": 0.0001476266849780323,
+            "importance": 0.0001476266849780323,
+            "effect": 0.006462571817698673
+          },
+          {
+            "feature": "bb_lower",
+            "value": 1072.706504062335,
+            "coefficient": 8.187467227609244e-05,
+            "importance": 8.187467227609244e-05,
+            "effect": 0.0030661666892538015
+          },
+          {
+            "feature": "bb_position",
+            "value": 0.850770735103249,
+            "coefficient": -0.00027563843227852323,
+            "importance": 0.00027563843227852323,
+            "effect": -0.0007895119782174562
+          },
+          {
+            "feature": "rsi_14",
+            "value": 78.87895406212675,
+            "coefficient": 0.00010498494869716143,
+            "importance": 0.00010498494869716143,
+            "effect": 0.0006743696144846287
+          },
+          {
+            "feature": "macd_signal",
+            "value": -4.871810784826838,
+            "coefficient": -0.0005904253786970536,
+            "importance": 0.0005904253786970536,
+            "effect": 0.0006742050633443096
+          },
+          {
+            "feature": "volume_ratio",
+            "value": 1.2416141978490614,
+            "coefficient": -0.00019625441953188404,
+            "importance": 0.00019625441953188404,
+            "effect": -0.00015682979265592347
+          },
+          {
+            "feature": "Volume",
+            "value": 51487488.0,
+            "coefficient": -0.0001244400767762082,
+            "importance": 0.0001244400767762082,
+            "effect": -9.547523585150426e-05
+          },
+          {
+            "feature": "macd",
+            "value": -0.8478389029537539,
+            "coefficient": -0.0005102206448578284,
+            "importance": 0.0005102206448578284,
+            "effect": 8.8918733003424e-05
+          },
+          {
+            "feature": "macd_hist",
+            "value": 4.023971881873084,
+            "coefficient": 1.7002118654786853e-05,
+            "importance": 1.7002118654786853e-05,
+            "effect": 3.160468636794892e-05
+          }
+        ],
+        "method": "Bayesian_Ridge_Regression",
+        "timestamp": "2025-10-31T04:31:59.814819"
+      },
+      "24h": {
+        "symbol": "BNB",
+        "current_price": 1102.21826171875,
+        "predicted_price": 1105.2485416592294,
+        "predicted_return": 0.0027492557923638403,
+        "prediction_std": 0.0007662150707780967,
+        "confidence": 0.95,
+        "horizon_hours": 24,
+        "causal_features_used": 16,
+        "causal_contributions": [
+          {
+            "feature": "Close",
+            "value": 1102.21826171875,
+            "coefficient": 0.024527500004783414,
+            "importance": 0.024527500004783414,
+            "effect": 1.0353517413662618
+          },
+          {
+            "feature": "Open",
+            "value": 1098.1826171875,
+            "coefficient": -0.02119609161950496,
+            "importance": 0.02119609161950496,
+            "effect": -0.8854892797381018
+          },
+          {
+            "feature": "Low",
+            "value": 1098.1826171875,
+            "coefficient": -0.0026198388590252543,
+            "importance": 0.0026198388590252543,
+            "effect": -0.10815294473030111
+          },
+          {
+            "feature": "ma_50",
+            "value": 1100.0733227539063,
+            "coefficient": -0.0005961173664106047,
+            "importance": 0.0005961173664106047,
+            "effect": -0.055217491447244305
+          },
+          {
+            "feature": "High",
+            "value": 1102.21826171875,
+            "coefficient": 0.0004171821845048197,
+            "importance": 0.0004171821845048197,
+            "effect": 0.017311369776239944
+          },
+          {
+            "feature": "ma_20",
+            "value": 1081.842333984375,
+            "coefficient": -0.00021894949004759015,
+            "importance": 0.00021894949004759015,
+            "effect": -0.010594565282182706
+          },
+          {
+            "feature": "bb_upper",
+            "value": 1107.3947654689152,
+            "coefficient": 0.00020328411459958522,
+            "importance": 0.00020328411459958522,
+            "effect": 0.009140243205479527
+          },
+          {
+            "feature": "bb_middle",
+            "value": 1090.050634765625,
+            "coefficient": 0.0001476266849780323,
+            "importance": 0.0001476266849780323,
+            "effect": 0.006462571817698673
+          },
+          {
+            "feature": "bb_lower",
+            "value": 1072.706504062335,
+            "coefficient": 8.187467227609244e-05,
+            "importance": 8.187467227609244e-05,
+            "effect": 0.0030661666892538015
+          },
+          {
+            "feature": "bb_position",
+            "value": 0.850770735103249,
+            "coefficient": -0.00027563843227852323,
+            "importance": 0.00027563843227852323,
+            "effect": -0.0007895119782174562
+          },
+          {
+            "feature": "rsi_14",
+            "value": 78.87895406212675,
+            "coefficient": 0.00010498494869716143,
+            "importance": 0.00010498494869716143,
+            "effect": 0.0006743696144846287
+          },
+          {
+            "feature": "macd_signal",
+            "value": -4.871810784826838,
+            "coefficient": -0.0005904253786970536,
+            "importance": 0.0005904253786970536,
+            "effect": 0.0006742050633443096
+          },
+          {
+            "feature": "volume_ratio",
+            "value": 1.2416141978490614,
+            "coefficient": -0.00019625441953188404,
+            "importance": 0.00019625441953188404,
+            "effect": -0.00015682979265592347
+          },
+          {
+            "feature": "Volume",
+            "value": 51487488.0,
+            "coefficient": -0.0001244400767762082,
+            "importance": 0.0001244400767762082,
+            "effect": -9.547523585150426e-05
+          },
+          {
+            "feature": "macd",
+            "value": -0.8478389029537539,
+            "coefficient": -0.0005102206448578284,
+            "importance": 0.0005102206448578284,
+            "effect": 8.8918733003424e-05
+          },
+          {
+            "feature": "macd_hist",
+            "value": 4.023971881873084,
+            "coefficient": 1.7002118654786853e-05,
+            "importance": 1.7002118654786853e-05,
+            "effect": 3.160468636794892e-05
+          }
+        ],
+        "method": "Bayesian_Ridge_Regression",
+        "timestamp": "2025-10-31T04:31:59.848804"
+      }
+    },
+    "ETH": {
+      "1h": {
+        "symbol": "ETH",
+        "current_price": 3833.353515625,
+        "predicted_price": 3839.2485688966176,
+        "predicted_return": 0.0015378318872988693,
+        "prediction_std": 0.0028747794078231837,
+        "confidence": 0.95,
+        "horizon_hours": 1,
+        "causal_features_used": 18,
+        "causal_contributions": [
+          {
+            "feature": "Open",
+            "value": 3829.958740234375,
+            "coefficient": -0.04359476253848377,
+            "importance": 0.04359476253848377,
+            "effect": -1.1571449207280853
+          },
+          {
+            "feature": "High",
+            "value": 3835.75244140625,
+            "coefficient": 0.019282806675581757,
+            "importance": 0.019282806675581757,
+            "effect": 0.5168131492272323
+          },
+          {
+            "feature": "ma_20",
+            "value": 3797.9005859375,
+            "coefficient": 0.010467075168365716,
+            "importance": 0.010467075168365716,
+            "effect": 0.29948956531305665
+          },
+          {
+            "feature": "Low",
+            "value": 3821.093994140625,
+            "coefficient": 0.009305638603868282,
+            "importance": 0.009305638603868282,
+            "effect": 0.24386449973654642
+          },
+          {
+            "feature": "bb_lower",
+            "value": 3799.3470189623376,
+            "coefficient": 0.0031764878871431723,
+            "importance": 0.0031764878871431723,
+            "effect": 0.08022670491173257
+          },
+          {
+            "feature": "bb_middle",
+            "value": 3833.1885986328125,
+            "coefficient": 0.002397950702051998,
+            "importance": 0.002397950702051998,
+            "effect": 0.06509994906108064
+          },
+          {
+            "feature": "ma_50",
+            "value": 3886.437353515625,
+            "coefficient": -0.0012483736083092048,
+            "importance": 0.0012483736083092048,
+            "effect": -0.06477350874549824
+          },
+          {
+            "feature": "market_cap",
+            "value": 459386731074.0357,
+            "coefficient": 0.0013764054295286163,
+            "importance": 0.0013764054295286163,
+            "effect": 0.040717025493645025
+          },
+          {
+            "feature": "bb_upper",
+            "value": 3867.0301783032874,
+            "coefficient": 0.0014422576924037838,
+            "importance": 0.0014422576924037838,
+            "effect": 0.040357223429820586
+          },
+          {
+            "feature": "transaction_count",
+            "value": 1613405.0,
+            "coefficient": 0.0003188857758748816,
+            "importance": 0.0003188857758748816,
+            "effect": 0.01907316818249822
+          },
+          {
+            "feature": "active_addresses",
+            "value": 640378.0,
+            "coefficient": -0.0012012311189288946,
+            "importance": 0.0012012311189288946,
+            "effect": -0.01733402399885368
+          },
+          {
+            "feature": "rsi_14",
+            "value": 69.37965107514356,
+            "coefficient": 0.0016823336149030849,
+            "importance": 0.0016823336149030849,
+            "effect": 0.01065395061454747
+          },
+          {
+            "feature": "bb_position",
+            "value": 0.50243660304488,
+            "coefficient": 0.0021953635995201944,
+            "importance": 0.0021953635995201944,
+            "effect": 0.003942273775271673
+          },
+          {
+            "feature": "macd_hist",
+            "value": 11.520169837833969,
+            "coefficient": 0.0024156003021839146,
+            "importance": 0.0024156003021839146,
+            "effect": 0.0038075484920401777
+          },
+          {
+            "feature": "macd_signal",
+            "value": -23.183101175824326,
+            "coefficient": -0.0012663759651358217,
+            "importance": 0.0012663759651358217,
+            "effect": 0.0016527996377599392
+          },
+          {
+            "feature": "volume_ratio",
+            "value": 0.6404426385102404,
+            "coefficient": -0.0003371945358762779,
+            "importance": 0.0003371945358762779,
+            "effect": -0.00016098522318369637
+          },
+          {
+            "feature": "macd",
+            "value": -11.662931337990358,
+            "coefficient": -0.0002556644681902106,
+            "importance": 0.0002556644681902106,
+            "effect": 0.00015751848351765364
+          },
+          {
+            "feature": "Volume",
+            "value": 1490276352.0,
+            "coefficient": 2.076867587702926e-05,
+            "importance": 2.076867587702926e-05,
+            "effect": 2.419680592944278e-05
+          }
+        ],
+        "method": "Bayesian_Ridge_Regression",
+        "timestamp": "2025-10-31T04:31:59.894117"
+      },
+      "4h": {
+        "symbol": "ETH",
+        "current_price": 3833.353515625,
+        "predicted_price": 3838.6590635694556,
+        "predicted_return": 0.0013840486985689823,
+        "prediction_std": 0.0028747794078231837,
+        "confidence": 0.95,
+        "horizon_hours": 4,
+        "causal_features_used": 18,
+        "causal_contributions": [
+          {
+            "feature": "Open",
+            "value": 3829.958740234375,
+            "coefficient": -0.04359476253848377,
+            "importance": 0.04359476253848377,
+            "effect": -1.1571449207280853
+          },
+          {
+            "feature": "High",
+            "value": 3835.75244140625,
+            "coefficient": 0.019282806675581757,
+            "importance": 0.019282806675581757,
+            "effect": 0.5168131492272323
+          },
+          {
+            "feature": "ma_20",
+            "value": 3797.9005859375,
+            "coefficient": 0.010467075168365716,
+            "importance": 0.010467075168365716,
+            "effect": 0.29948956531305665
+          },
+          {
+            "feature": "Low",
+            "value": 3821.093994140625,
+            "coefficient": 0.009305638603868282,
+            "importance": 0.009305638603868282,
+            "effect": 0.24386449973654642
+          },
+          {
+            "feature": "bb_lower",
+            "value": 3799.3470189623376,
+            "coefficient": 0.0031764878871431723,
+            "importance": 0.0031764878871431723,
+            "effect": 0.08022670491173257
+          },
+          {
+            "feature": "bb_middle",
+            "value": 3833.1885986328125,
+            "coefficient": 0.002397950702051998,
+            "importance": 0.002397950702051998,
+            "effect": 0.06509994906108064
+          },
+          {
+            "feature": "ma_50",
+            "value": 3886.437353515625,
+            "coefficient": -0.0012483736083092048,
+            "importance": 0.0012483736083092048,
+            "effect": -0.06477350874549824
+          },
+          {
+            "feature": "market_cap",
+            "value": 459386731074.0357,
+            "coefficient": 0.0013764054295286163,
+            "importance": 0.0013764054295286163,
+            "effect": 0.040717025493645025
+          },
+          {
+            "feature": "bb_upper",
+            "value": 3867.0301783032874,
+            "coefficient": 0.0014422576924037838,
+            "importance": 0.0014422576924037838,
+            "effect": 0.040357223429820586
+          },
+          {
+            "feature": "transaction_count",
+            "value": 1613405.0,
+            "coefficient": 0.0003188857758748816,
+            "importance": 0.0003188857758748816,
+            "effect": 0.01907316818249822
+          },
+          {
+            "feature": "active_addresses",
+            "value": 640378.0,
+            "coefficient": -0.0012012311189288946,
+            "importance": 0.0012012311189288946,
+            "effect": -0.01733402399885368
+          },
+          {
+            "feature": "rsi_14",
+            "value": 69.37965107514356,
+            "coefficient": 0.0016823336149030849,
+            "importance": 0.0016823336149030849,
+            "effect": 0.01065395061454747
+          },
+          {
+            "feature": "bb_position",
+            "value": 0.50243660304488,
+            "coefficient": 0.0021953635995201944,
+            "importance": 0.0021953635995201944,
+            "effect": 0.003942273775271673
+          },
+          {
+            "feature": "macd_hist",
+            "value": 11.520169837833969,
+            "coefficient": 0.0024156003021839146,
+            "importance": 0.0024156003021839146,
+            "effect": 0.0038075484920401777
+          },
+          {
+            "feature": "macd_signal",
+            "value": -23.183101175824326,
+            "coefficient": -0.0012663759651358217,
+            "importance": 0.0012663759651358217,
+            "effect": 0.0016527996377599392
+          },
+          {
+            "feature": "volume_ratio",
+            "value": 0.6404426385102404,
+            "coefficient": -0.0003371945358762779,
+            "importance": 0.0003371945358762779,
+            "effect": -0.00016098522318369637
+          },
+          {
+            "feature": "macd",
+            "value": -11.662931337990358,
+            "coefficient": -0.0002556644681902106,
+            "importance": 0.0002556644681902106,
+            "effect": 0.00015751848351765364
+          },
+          {
+            "feature": "Volume",
+            "value": 1490276352.0,
+            "coefficient": 2.076867587702926e-05,
+            "importance": 2.076867587702926e-05,
+            "effect": 2.419680592944278e-05
+          }
+        ],
+        "method": "Bayesian_Ridge_Regression",
+        "timestamp": "2025-10-31T04:31:59.932134"
+      },
+      "24h": {
+        "symbol": "ETH",
+        "current_price": 3833.353515625,
+        "predicted_price": 3838.0695582422936,
+        "predicted_return": 0.0012302655098390956,
+        "prediction_std": 0.0028747794078231837,
+        "confidence": 0.95,
+        "horizon_hours": 24,
+        "causal_features_used": 18,
+        "causal_contributions": [
+          {
+            "feature": "Open",
+            "value": 3829.958740234375,
+            "coefficient": -0.04359476253848377,
+            "importance": 0.04359476253848377,
+            "effect": -1.1571449207280853
+          },
+          {
+            "feature": "High",
+            "value": 3835.75244140625,
+            "coefficient": 0.019282806675581757,
+            "importance": 0.019282806675581757,
+            "effect": 0.5168131492272323
+          },
+          {
+            "feature": "ma_20",
+            "value": 3797.9005859375,
+            "coefficient": 0.010467075168365716,
+            "importance": 0.010467075168365716,
+            "effect": 0.29948956531305665
+          },
+          {
+            "feature": "Low",
+            "value": 3821.093994140625,
+            "coefficient": 0.009305638603868282,
+            "importance": 0.009305638603868282,
+            "effect": 0.24386449973654642
+          },
+          {
+            "feature": "bb_lower",
+            "value": 3799.3470189623376,
+            "coefficient": 0.0031764878871431723,
+            "importance": 0.0031764878871431723,
+            "effect": 0.08022670491173257
+          },
+          {
+            "feature": "bb_middle",
+            "value": 3833.1885986328125,
+            "coefficient": 0.002397950702051998,
+            "importance": 0.002397950702051998,
+            "effect": 0.06509994906108064
+          },
+          {
+            "feature": "ma_50",
+            "value": 3886.437353515625,
+            "coefficient": -0.0012483736083092048,
+            "importance": 0.0012483736083092048,
+            "effect": -0.06477350874549824
+          },
+          {
+            "feature": "market_cap",
+            "value": 459386731074.0357,
+            "coefficient": 0.0013764054295286163,
+            "importance": 0.0013764054295286163,
+            "effect": 0.040717025493645025
+          },
+          {
+            "feature": "bb_upper",
+            "value": 3867.0301783032874,
+            "coefficient": 0.0014422576924037838,
+            "importance": 0.0014422576924037838,
+            "effect": 0.040357223429820586
+          },
+          {
+            "feature": "transaction_count",
+            "value": 1613405.0,
+            "coefficient": 0.0003188857758748816,
+            "importance": 0.0003188857758748816,
+            "effect": 0.01907316818249822
+          },
+          {
+            "feature": "active_addresses",
+            "value": 640378.0,
+            "coefficient": -0.0012012311189288946,
+            "importance": 0.0012012311189288946,
+            "effect": -0.01733402399885368
+          },
+          {
+            "feature": "rsi_14",
+            "value": 69.37965107514356,
+            "coefficient": 0.0016823336149030849,
+            "importance": 0.0016823336149030849,
+            "effect": 0.01065395061454747
+          },
+          {
+            "feature": "bb_position",
+            "value": 0.50243660304488,
+            "coefficient": 0.0021953635995201944,
+            "importance": 0.0021953635995201944,
+            "effect": 0.003942273775271673
+          },
+          {
+            "feature": "macd_hist",
+            "value": 11.520169837833969,
+            "coefficient": 0.0024156003021839146,
+            "importance": 0.0024156003021839146,
+            "effect": 0.0038075484920401777
+          },
+          {
+            "feature": "macd_signal",
+            "value": -23.183101175824326,
+            "coefficient": -0.0012663759651358217,
+            "importance": 0.0012663759651358217,
+            "effect": 0.0016527996377599392
+          },
+          {
+            "feature": "volume_ratio",
+            "value": 0.6404426385102404,
+            "coefficient": -0.0003371945358762779,
+            "importance": 0.0003371945358762779,
+            "effect": -0.00016098522318369637
+          },
+          {
+            "feature": "macd",
+            "value": -11.662931337990358,
+            "coefficient": -0.0002556644681902106,
+            "importance": 0.0002556644681902106,
+            "effect": 0.00015751848351765364
+          },
+          {
+            "feature": "Volume",
+            "value": 1490276352.0,
+            "coefficient": 2.076867587702926e-05,
+            "importance": 2.076867587702926e-05,
+            "effect": 2.419680592944278e-05
+          }
+        ],
+        "method": "Bayesian_Ridge_Regression",
+        "timestamp": "2025-10-31T04:31:59.976059"
+      }
+    },
+    "ADA": {
+      "1h": {
+        "symbol": "ADA",
+        "current_price": 0.6114438772201538,
+        "predicted_price": 0.6116520478457453,
+        "predicted_return": 0.00034045745381891903,
+        "prediction_std": 0.0006943082410760204,
+        "confidence": 0.95,
+        "horizon_hours": 1,
+        "causal_features_used": 19,
+        "causal_contributions": [
+          {
+            "feature": "Close",
+            "value": 0.6114438772201538,
+            "coefficient": 0.04270681828937079,
+            "importance": 0.04270681828937079,
+            "effect": 0.9875812949367639
+          },
+          {
+            "feature": "Open",
+            "value": 0.6111632585525513,
+            "coefficient": -0.03630429408603744,
+            "importance": 0.03630429408603744,
+            "effect": -0.8364342085041327
+          },
+          {
+            "feature": "Low",
+            "value": 0.6096567511558533,
+            "coefficient": -0.0034469535712664504,
+            "importance": 0.0034469535712664504,
+            "effect": -0.07906329140056267
+          },
+          {
+            "feature": "ma_20",
+            "value": 0.6055566787719726,
+            "coefficient": -0.0020675800267450843,
+            "importance": 0.0020675800267450843,
+            "effect": -0.05535427733081061
+          },
+          {
+            "feature": "High",
+            "value": 0.6114493608474731,
+            "coefficient": -0.00035602408596262106,
+            "importance": 0.00035602408596262106,
+            "effect": -0.008246080074606671
+          },
+          {
+            "feature": "ma_50",
+            "value": 0.628215355873108,
+            "coefficient": 0.00012384250825998383,
+            "importance": 0.00012384250825998383,
+            "effect": 0.0065152662478652704
+          },
+          {
+            "feature": "bb_upper",
+            "value": 0.6175850738568522,
+            "coefficient": -0.0002380629130321622,
+            "importance": 0.0002380629130321622,
+            "effect": -0.006164801811582823
+          },
+          {
+            "feature": "market_cap",
+            "value": 21684037380.680504,
+            "coefficient": 0.0002726147794792765,
+            "importance": 0.0002726147794792765,
+            "effect": 0.006014491146033276
+          },
+          {
+            "feature": "active_addresses",
+            "value": 24554.0,
+            "coefficient": -0.00023469451149496224,
+            "importance": 0.00023469451149496224,
+            "effect": -0.003915315377578561
+          },
+          {
+            "feature": "transaction_count",
+            "value": 35318.0,
+            "coefficient": 0.000235465080880808,
+            "importance": 0.000235465080880808,
+            "effect": 0.00352786102535761
+          },
+          {
+            "feature": "bb_middle",
+            "value": 0.6097633242607117,
+            "coefficient": -0.00013156878362537388,
+            "importance": 0.00013156878362537388,
+            "effect": -0.003141520086076002
+          },
+          {
+            "feature": "macd_hist",
+            "value": 0.0025443005953793355,
+            "coefficient": -0.0004705906952216959,
+            "importance": 0.0004705906952216959,
+            "effect": -0.0007842257839956089
+          },
+          {
+            "feature": "bb_lower",
+            "value": 0.6019415746645711,
+            "coefficient": -3.657555604053388e-05,
+            "importance": 3.657555604053388e-05,
+            "effect": -0.0007726094736993228
+          },
+          {
+            "feature": "macd_signal",
+            "value": -0.007135585079956798,
+            "coefficient": -0.0002513559572159981,
+            "importance": 0.0002513559572159981,
+            "effect": 0.0005502471325949938
+          },
+          {
+            "feature": "macd",
+            "value": -0.0045912844845774625,
+            "coefficient": -0.00042902860559356577,
+            "importance": 0.00042902860559356577,
+            "effect": 0.0005495522422087534
+          },
+          {
+            "feature": "rsi_14",
+            "value": 68.73496492109902,
+            "coefficient": 1.374752337205025e-05,
+            "importance": 1.374752337205025e-05,
+            "effect": 7.520239012984319e-05
+          },
+          {
+            "feature": "bb_position",
+            "value": 0.6074281960859845,
+            "coefficient": -2.6926666207207042e-05,
+            "importance": 2.6926666207207042e-05,
+            "effect": -5.615538885710594e-05
+          },
+          {
+            "feature": "Volume",
+            "value": 5732352.0,
+            "coefficient": -9.139825448901257e-05,
+            "importance": 9.139825448901257e-05,
+            "effect": -1.620418531668778e-05
+          },
+          {
+            "feature": "volume_ratio",
+            "value": 0.7206151875636596,
+            "coefficient": -1.4422930932239314e-05,
+            "importance": 1.4422930932239314e-05,
+            "effect": -6.057763344226659e-06
+          }
+        ],
+        "method": "Bayesian_Ridge_Regression",
+        "timestamp": "2025-10-31T04:32:00.011040"
+      },
+      "4h": {
+        "symbol": "ADA",
+        "current_price": 0.6114438772201538,
+        "predicted_price": 0.6116312307831862,
+        "predicted_return": 0.0003064117084370271,
+        "prediction_std": 0.0006943082410760204,
+        "confidence": 0.95,
+        "horizon_hours": 4,
+        "causal_features_used": 19,
+        "causal_contributions": [
+          {
+            "feature": "Close",
+            "value": 0.6114438772201538,
+            "coefficient": 0.04270681828937079,
+            "importance": 0.04270681828937079,
+            "effect": 0.9875812949367639
+          },
+          {
+            "feature": "Open",
+            "value": 0.6111632585525513,
+            "coefficient": -0.03630429408603744,
+            "importance": 0.03630429408603744,
+            "effect": -0.8364342085041327
+          },
+          {
+            "feature": "Low",
+            "value": 0.6096567511558533,
+            "coefficient": -0.0034469535712664504,
+            "importance": 0.0034469535712664504,
+            "effect": -0.07906329140056267
+          },
+          {
+            "feature": "ma_20",
+            "value": 0.6055566787719726,
+            "coefficient": -0.0020675800267450843,
+            "importance": 0.0020675800267450843,
+            "effect": -0.05535427733081061
+          },
+          {
+            "feature": "High",
+            "value": 0.6114493608474731,
+            "coefficient": -0.00035602408596262106,
+            "importance": 0.00035602408596262106,
+            "effect": -0.008246080074606671
+          },
+          {
+            "feature": "ma_50",
+            "value": 0.628215355873108,
+            "coefficient": 0.00012384250825998383,
+            "importance": 0.00012384250825998383,
+            "effect": 0.0065152662478652704
+          },
+          {
+            "feature": "bb_upper",
+            "value": 0.6175850738568522,
+            "coefficient": -0.0002380629130321622,
+            "importance": 0.0002380629130321622,
+            "effect": -0.006164801811582823
+          },
+          {
+            "feature": "market_cap",
+            "value": 21684037380.680504,
+            "coefficient": 0.0002726147794792765,
+            "importance": 0.0002726147794792765,
+            "effect": 0.006014491146033276
+          },
+          {
+            "feature": "active_addresses",
+            "value": 24554.0,
+            "coefficient": -0.00023469451149496224,
+            "importance": 0.00023469451149496224,
+            "effect": -0.003915315377578561
+          },
+          {
+            "feature": "transaction_count",
+            "value": 35318.0,
+            "coefficient": 0.000235465080880808,
+            "importance": 0.000235465080880808,
+            "effect": 0.00352786102535761
+          },
+          {
+            "feature": "bb_middle",
+            "value": 0.6097633242607117,
+            "coefficient": -0.00013156878362537388,
+            "importance": 0.00013156878362537388,
+            "effect": -0.003141520086076002
+          },
+          {
+            "feature": "macd_hist",
+            "value": 0.0025443005953793355,
+            "coefficient": -0.0004705906952216959,
+            "importance": 0.0004705906952216959,
+            "effect": -0.0007842257839956089
+          },
+          {
+            "feature": "bb_lower",
+            "value": 0.6019415746645711,
+            "coefficient": -3.657555604053388e-05,
+            "importance": 3.657555604053388e-05,
+            "effect": -0.0007726094736993228
+          },
+          {
+            "feature": "macd_signal",
+            "value": -0.007135585079956798,
+            "coefficient": -0.0002513559572159981,
+            "importance": 0.0002513559572159981,
+            "effect": 0.0005502471325949938
+          },
+          {
+            "feature": "macd",
+            "value": -0.0045912844845774625,
+            "coefficient": -0.00042902860559356577,
+            "importance": 0.00042902860559356577,
+            "effect": 0.0005495522422087534
+          },
+          {
+            "feature": "rsi_14",
+            "value": 68.73496492109902,
+            "coefficient": 1.374752337205025e-05,
+            "importance": 1.374752337205025e-05,
+            "effect": 7.520239012984319e-05
+          },
+          {
+            "feature": "bb_position",
+            "value": 0.6074281960859845,
+            "coefficient": -2.6926666207207042e-05,
+            "importance": 2.6926666207207042e-05,
+            "effect": -5.615538885710594e-05
+          },
+          {
+            "feature": "Volume",
+            "value": 5732352.0,
+            "coefficient": -9.139825448901257e-05,
+            "importance": 9.139825448901257e-05,
+            "effect": -1.620418531668778e-05
+          },
+          {
+            "feature": "volume_ratio",
+            "value": 0.7206151875636596,
+            "coefficient": -1.4422930932239314e-05,
+            "importance": 1.4422930932239314e-05,
+            "effect": -6.057763344226659e-06
+          }
+        ],
+        "method": "Bayesian_Ridge_Regression",
+        "timestamp": "2025-10-31T04:32:00.040067"
+      },
+      "24h": {
+        "symbol": "ADA",
+        "current_price": 0.6114438772201538,
+        "predicted_price": 0.6116104137206271,
+        "predicted_return": 0.00027236596305513526,
+        "prediction_std": 0.0006943082410760204,
+        "confidence": 0.95,
+        "horizon_hours": 24,
+        "causal_features_used": 19,
+        "causal_contributions": [
+          {
+            "feature": "Close",
+            "value": 0.6114438772201538,
+            "coefficient": 0.04270681828937079,
+            "importance": 0.04270681828937079,
+            "effect": 0.9875812949367639
+          },
+          {
+            "feature": "Open",
+            "value": 0.6111632585525513,
+            "coefficient": -0.03630429408603744,
+            "importance": 0.03630429408603744,
+            "effect": -0.8364342085041327
+          },
+          {
+            "feature": "Low",
+            "value": 0.6096567511558533,
+            "coefficient": -0.0034469535712664504,
+            "importance": 0.0034469535712664504,
+            "effect": -0.07906329140056267
+          },
+          {
+            "feature": "ma_20",
+            "value": 0.6055566787719726,
+            "coefficient": -0.0020675800267450843,
+            "importance": 0.0020675800267450843,
+            "effect": -0.05535427733081061
+          },
+          {
+            "feature": "High",
+            "value": 0.6114493608474731,
+            "coefficient": -0.00035602408596262106,
+            "importance": 0.00035602408596262106,
+            "effect": -0.008246080074606671
+          },
+          {
+            "feature": "ma_50",
+            "value": 0.628215355873108,
+            "coefficient": 0.00012384250825998383,
+            "importance": 0.00012384250825998383,
+            "effect": 0.0065152662478652704
+          },
+          {
+            "feature": "bb_upper",
+            "value": 0.6175850738568522,
+            "coefficient": -0.0002380629130321622,
+            "importance": 0.0002380629130321622,
+            "effect": -0.006164801811582823
+          },
+          {
+            "feature": "market_cap",
+            "value": 21684037380.680504,
+            "coefficient": 0.0002726147794792765,
+            "importance": 0.0002726147794792765,
+            "effect": 0.006014491146033276
+          },
+          {
+            "feature": "active_addresses",
+            "value": 24554.0,
+            "coefficient": -0.00023469451149496224,
+            "importance": 0.00023469451149496224,
+            "effect": -0.003915315377578561
+          },
+          {
+            "feature": "transaction_count",
+            "value": 35318.0,
+            "coefficient": 0.000235465080880808,
+            "importance": 0.000235465080880808,
+            "effect": 0.00352786102535761
+          },
+          {
+            "feature": "bb_middle",
+            "value": 0.6097633242607117,
+            "coefficient": -0.00013156878362537388,
+            "importance": 0.00013156878362537388,
+            "effect": -0.003141520086076002
+          },
+          {
+            "feature": "macd_hist",
+            "value": 0.0025443005953793355,
+            "coefficient": -0.0004705906952216959,
+            "importance": 0.0004705906952216959,
+            "effect": -0.0007842257839956089
+          },
+          {
+            "feature": "bb_lower",
+            "value": 0.6019415746645711,
+            "coefficient": -3.657555604053388e-05,
+            "importance": 3.657555604053388e-05,
+            "effect": -0.0007726094736993228
+          },
+          {
+            "feature": "macd_signal",
+            "value": -0.007135585079956798,
+            "coefficient": -0.0002513559572159981,
+            "importance": 0.0002513559572159981,
+            "effect": 0.0005502471325949938
+          },
+          {
+            "feature": "macd",
+            "value": -0.0045912844845774625,
+            "coefficient": -0.00042902860559356577,
+            "importance": 0.00042902860559356577,
+            "effect": 0.0005495522422087534
+          },
+          {
+            "feature": "rsi_14",
+            "value": 68.73496492109902,
+            "coefficient": 1.374752337205025e-05,
+            "importance": 1.374752337205025e-05,
+            "effect": 7.520239012984319e-05
+          },
+          {
+            "feature": "bb_position",
+            "value": 0.6074281960859845,
+            "coefficient": -2.6926666207207042e-05,
+            "importance": 2.6926666207207042e-05,
+            "effect": -5.615538885710594e-05
+          },
+          {
+            "feature": "Volume",
+            "value": 5732352.0,
+            "coefficient": -9.139825448901257e-05,
+            "importance": 9.139825448901257e-05,
+            "effect": -1.620418531668778e-05
+          },
+          {
+            "feature": "volume_ratio",
+            "value": 0.7206151875636596,
+            "coefficient": -1.4422930932239314e-05,
+            "importance": 1.4422930932239314e-05,
+            "effect": -6.057763344226659e-06
+          }
+        ],
+        "method": "Bayesian_Ridge_Regression",
+        "timestamp": "2025-10-31T04:32:00.060069"
+      }
+    },
+    "BTC": {
+      "1h": {
+        "symbol": "BTC",
+        "current_price": 109590.5,
+        "predicted_price": 109733.982208662,
+        "predicted_return": 0.0013092577245472944,
+        "prediction_std": 0.0015119352950917753,
+        "confidence": 0.95,
+        "horizon_hours": 1,
+        "causal_features_used": 8,
+        "causal_contributions": [
+          {
+            "feature": "Close",
+            "value": 109590.5,
+            "coefficient": 0.024967215449708778,
+            "importance": 0.024967215449708778,
+            "effect": 1.044440584123789
+          },
+          {
+            "feature": "Open",
+            "value": 109421.9921875,
+            "coefficient": -0.020343584943913244,
+            "importance": 0.020343584943913244,
+            "effect": -0.8433828125123775
+          },
+          {
+            "feature": "Low",
+            "value": 109186.0390625,
+            "coefficient": -0.004003279269848592,
+            "importance": 0.004003279269848592,
+            "effect": -0.16162786399130044
+          },
+          {
+            "feature": "bb_upper",
+            "value": 110442.56979733902,
+            "coefficient": -0.0004663492171787095,
+            "importance": 0.0004663492171787095,
+            "effect": -0.022999217091484683
+          },
+          {
+            "feature": "ma_20",
+            "value": 108496.754296875,
+            "coefficient": -0.00026531381989278006,
+            "importance": 0.00026531381989278006,
+            "effect": -0.012167906176402938
+          },
+          {
+            "feature": "price_usd",
+            "value": 108019.723841905,
+            "coefficient": -0.00017996308836491304,
+            "importance": 0.00017996308836491304,
+            "effect": -0.00778300699588875
+          },
+          {
+            "feature": "miner_revenue",
+            "value": 46366755.927553706,
+            "coefficient": 0.0003562671546275667,
+            "importance": 0.0003562671546275667,
+            "effect": 0.0031418077551440033
+          },
+          {
+            "feature": "rsi_14",
+            "value": 71.05802072699,
+            "coefficient": -0.0001003130459050277,
+            "importance": 0.0001003130459050277,
+            "effect": -0.0006705963045564714
+          }
+        ],
+        "method": "Bayesian_Ridge_Regression",
+        "timestamp": "2025-10-31T04:32:00.074087"
+      },
+      "4h": {
+        "symbol": "BTC",
+        "current_price": 109590.5,
+        "predicted_price": 109719.63398779581,
+        "predicted_return": 0.001178331952092565,
+        "prediction_std": 0.0015119352950917753,
+        "confidence": 0.95,
+        "horizon_hours": 4,
+        "causal_features_used": 8,
+        "causal_contributions": [
+          {
+            "feature": "Close",
+            "value": 109590.5,
+            "coefficient": 0.024967215449708778,
+            "importance": 0.024967215449708778,
+            "effect": 1.044440584123789
+          },
+          {
+            "feature": "Open",
+            "value": 109421.9921875,
+            "coefficient": -0.020343584943913244,
+            "importance": 0.020343584943913244,
+            "effect": -0.8433828125123775
+          },
+          {
+            "feature": "Low",
+            "value": 109186.0390625,
+            "coefficient": -0.004003279269848592,
+            "importance": 0.004003279269848592,
+            "effect": -0.16162786399130044
+          },
+          {
+            "feature": "bb_upper",
+            "value": 110442.56979733902,
+            "coefficient": -0.0004663492171787095,
+            "importance": 0.0004663492171787095,
+            "effect": -0.022999217091484683
+          },
+          {
+            "feature": "ma_20",
+            "value": 108496.754296875,
+            "coefficient": -0.00026531381989278006,
+            "importance": 0.00026531381989278006,
+            "effect": -0.012167906176402938
+          },
+          {
+            "feature": "price_usd",
+            "value": 108019.723841905,
+            "coefficient": -0.00017996308836491304,
+            "importance": 0.00017996308836491304,
+            "effect": -0.00778300699588875
+          },
+          {
+            "feature": "miner_revenue",
+            "value": 46366755.927553706,
+            "coefficient": 0.0003562671546275667,
+            "importance": 0.0003562671546275667,
+            "effect": 0.0031418077551440033
+          },
+          {
+            "feature": "rsi_14",
+            "value": 71.05802072699,
+            "coefficient": -0.0001003130459050277,
+            "importance": 0.0001003130459050277,
+            "effect": -0.0006705963045564714
+          }
+        ],
+        "method": "Bayesian_Ridge_Regression",
+        "timestamp": "2025-10-31T04:32:00.087050"
+      },
+      "24h": {
+        "symbol": "BTC",
+        "current_price": 109590.5,
+        "predicted_price": 109705.2857669296,
+        "predicted_return": 0.0010474061796378355,
+        "prediction_std": 0.0015119352950917753,
+        "confidence": 0.95,
+        "horizon_hours": 24,
+        "causal_features_used": 8,
+        "causal_contributions": [
+          {
+            "feature": "Close",
+            "value": 109590.5,
+            "coefficient": 0.024967215449708778,
+            "importance": 0.024967215449708778,
+            "effect": 1.044440584123789
+          },
+          {
+            "feature": "Open",
+            "value": 109421.9921875,
+            "coefficient": -0.020343584943913244,
+            "importance": 0.020343584943913244,
+            "effect": -0.8433828125123775
+          },
+          {
+            "feature": "Low",
+            "value": 109186.0390625,
+            "coefficient": -0.004003279269848592,
+            "importance": 0.004003279269848592,
+            "effect": -0.16162786399130044
+          },
+          {
+            "feature": "bb_upper",
+            "value": 110442.56979733902,
+            "coefficient": -0.0004663492171787095,
+            "importance": 0.0004663492171787095,
+            "effect": -0.022999217091484683
+          },
+          {
+            "feature": "ma_20",
+            "value": 108496.754296875,
+            "coefficient": -0.00026531381989278006,
+            "importance": 0.00026531381989278006,
+            "effect": -0.012167906176402938
+          },
+          {
+            "feature": "price_usd",
+            "value": 108019.723841905,
+            "coefficient": -0.00017996308836491304,
+            "importance": 0.00017996308836491304,
+            "effect": -0.00778300699588875
+          },
+          {
+            "feature": "miner_revenue",
+            "value": 46366755.927553706,
+            "coefficient": 0.0003562671546275667,
+            "importance": 0.0003562671546275667,
+            "effect": 0.0031418077551440033
+          },
+          {
+            "feature": "rsi_14",
+            "value": 71.05802072699,
+            "coefficient": -0.0001003130459050277,
+            "importance": 0.0001003130459050277,
+            "effect": -0.0006705963045564714
+          }
+        ],
+        "method": "Bayesian_Ridge_Regression",
+        "timestamp": "2025-10-31T04:32:00.099125"
+      }
+    }
+  },
+  "trading_signals": {
+    "BNB": [
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "time_horizon": "1h",
+        "horizon_hours": 1,
+        "buy_rate": 1102.21826171875,
+        "buy_time": "2025-10-31T04:32:00.100086",
+        "sell_rate": 1106.0061116443494,
+        "sell_time": "2025-10-31T05:32:00.100086",
+        "stop_loss": 1100.3243367559503,
+        "current_price": 1102.21826171875,
+        "predicted_price": 1106.0061116443494,
+        "expected_return_pct": 0.3436569740454852,
+        "confidence": 0.95,
+        "risk_reward_ratio": 2.0,
+        "position_size": 0.0326474125343206,
+        "causal_factors": [
+          {
+            "feature": "Close",
+            "value": 1102.21826171875,
+            "coefficient": 0.024527500004783414,
+            "importance": 0.024527500004783414,
+            "effect": 1.0353517413662618
+          },
+          {
+            "feature": "Open",
+            "value": 1098.1826171875,
+            "coefficient": -0.02119609161950496,
+            "importance": 0.02119609161950496,
+            "effect": -0.8854892797381018
+          },
+          {
+            "feature": "Low",
+            "value": 1098.1826171875,
+            "coefficient": -0.0026198388590252543,
+            "importance": 0.0026198388590252543,
+            "effect": -0.10815294473030111
+          }
+        ],
+        "timestamp": "2025-10-31T04:32:00.100086"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "time_horizon": "4h",
+        "horizon_hours": 4,
+        "buy_rate": 1102.21826171875,
+        "buy_time": "2025-10-31T04:32:00.100086",
+        "sell_rate": 1105.6273266517892,
+        "sell_time": "2025-10-31T08:32:00.100086",
+        "stop_loss": 1100.5137292522304,
+        "current_price": 1102.21826171875,
+        "predicted_price": 1105.6273266517892,
+        "expected_return_pct": 0.30929127664091194,
+        "confidence": 0.95,
+        "risk_reward_ratio": 2.0,
+        "position_size": 0.029382671280888537,
+        "causal_factors": [
+          {
+            "feature": "Close",
+            "value": 1102.21826171875,
+            "coefficient": 0.024527500004783414,
+            "importance": 0.024527500004783414,
+            "effect": 1.0353517413662618
+          },
+          {
+            "feature": "Open",
+            "value": 1098.1826171875,
+            "coefficient": -0.02119609161950496,
+            "importance": 0.02119609161950496,
+            "effect": -0.8854892797381018
+          },
+          {
+            "feature": "Low",
+            "value": 1098.1826171875,
+            "coefficient": -0.0026198388590252543,
+            "importance": 0.0026198388590252543,
+            "effect": -0.10815294473030111
+          }
+        ],
+        "timestamp": "2025-10-31T04:32:00.100086"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "time_horizon": "24h",
+        "horizon_hours": 24,
+        "buy_rate": 1102.21826171875,
+        "buy_time": "2025-10-31T04:32:00.101060",
+        "sell_rate": 1105.2485416592294,
+        "sell_time": "2025-11-01T04:32:00.101060",
+        "stop_loss": 1100.7031217485103,
+        "current_price": 1102.21826171875,
+        "predicted_price": 1105.2485416592294,
+        "expected_return_pct": 0.2749255792363799,
+        "confidence": 0.95,
+        "risk_reward_ratio": 2.0,
+        "position_size": 0.026117930027456483,
+        "causal_factors": [
+          {
+            "feature": "Close",
+            "value": 1102.21826171875,
+            "coefficient": 0.024527500004783414,
+            "importance": 0.024527500004783414,
+            "effect": 1.0353517413662618
+          },
+          {
+            "feature": "Open",
+            "value": 1098.1826171875,
+            "coefficient": -0.02119609161950496,
+            "importance": 0.02119609161950496,
+            "effect": -0.8854892797381018
+          },
+          {
+            "feature": "Low",
+            "value": 1098.1826171875,
+            "coefficient": -0.0026198388590252543,
+            "importance": 0.0026198388590252543,
+            "effect": -0.10815294473030111
+          }
+        ],
+        "timestamp": "2025-10-31T04:32:00.101060"
+      }
+    ],
+    "ETH": [
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "time_horizon": "1h",
+        "horizon_hours": 1,
+        "buy_rate": 3833.353515625,
+        "buy_time": "2025-10-31T04:32:00.102063",
+        "sell_rate": 3839.2485688966176,
+        "sell_time": "2025-10-31T05:32:00.102063",
+        "stop_loss": 3830.405988989191,
+        "current_price": 3833.353515625,
+        "predicted_price": 3839.2485688966176,
+        "expected_return_pct": 0.15378318872989344,
+        "confidence": 0.95,
+        "risk_reward_ratio": 1.9999999999998457,
+        "position_size": 0.014609402929339259,
+        "causal_factors": [
+          {
+            "feature": "Open",
+            "value": 3829.958740234375,
+            "coefficient": -0.04359476253848377,
+            "importance": 0.04359476253848377,
+            "effect": -1.1571449207280853
+          },
+          {
+            "feature": "High",
+            "value": 3835.75244140625,
+            "coefficient": 0.019282806675581757,
+            "importance": 0.019282806675581757,
+            "effect": 0.5168131492272323
+          },
+          {
+            "feature": "ma_20",
+            "value": 3797.9005859375,
+            "coefficient": 0.010467075168365716,
+            "importance": 0.010467075168365716,
+            "effect": 0.29948956531305665
+          }
+        ],
+        "timestamp": "2025-10-31T04:32:00.102063"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "time_horizon": "4h",
+        "horizon_hours": 4,
+        "buy_rate": 3833.353515625,
+        "buy_time": "2025-10-31T04:32:00.102063",
+        "sell_rate": 3838.6590635694556,
+        "sell_time": "2025-10-31T08:32:00.102063",
+        "stop_loss": 3830.700741652772,
+        "current_price": 3833.353515625,
+        "predicted_price": 3838.6590635694556,
+        "expected_return_pct": 0.13840486985689815,
+        "confidence": 0.95,
+        "risk_reward_ratio": 2.0,
+        "position_size": 0.01314846263640533,
+        "causal_factors": [
+          {
+            "feature": "Open",
+            "value": 3829.958740234375,
+            "coefficient": -0.04359476253848377,
+            "importance": 0.04359476253848377,
+            "effect": -1.1571449207280853
+          },
+          {
+            "feature": "High",
+            "value": 3835.75244140625,
+            "coefficient": 0.019282806675581757,
+            "importance": 0.019282806675581757,
+            "effect": 0.5168131492272323
+          },
+          {
+            "feature": "ma_20",
+            "value": 3797.9005859375,
+            "coefficient": 0.010467075168365716,
+            "importance": 0.010467075168365716,
+            "effect": 0.29948956531305665
+          }
+        ],
+        "timestamp": "2025-10-31T04:32:00.102063"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "time_horizon": "24h",
+        "horizon_hours": 24,
+        "buy_rate": 3833.353515625,
+        "buy_time": "2025-10-31T04:32:00.103208",
+        "sell_rate": 3838.0695582422936,
+        "sell_time": "2025-11-01T04:32:00.103208",
+        "stop_loss": 3830.995494316353,
+        "current_price": 3833.353515625,
+        "predicted_price": 3838.0695582422936,
+        "expected_return_pct": 0.12302655098390287,
+        "confidence": 0.95,
+        "risk_reward_ratio": 1.999999999999807,
+        "position_size": 0.011687522343471408,
+        "causal_factors": [
+          {
+            "feature": "Open",
+            "value": 3829.958740234375,
+            "coefficient": -0.04359476253848377,
+            "importance": 0.04359476253848377,
+            "effect": -1.1571449207280853
+          },
+          {
+            "feature": "High",
+            "value": 3835.75244140625,
+            "coefficient": 0.019282806675581757,
+            "importance": 0.019282806675581757,
+            "effect": 0.5168131492272323
+          },
+          {
+            "feature": "ma_20",
+            "value": 3797.9005859375,
+            "coefficient": 0.010467075168365716,
+            "importance": 0.010467075168365716,
+            "effect": 0.29948956531305665
+          }
+        ],
+        "timestamp": "2025-10-31T04:32:00.103208"
+      }
+    ],
+    "ADA": [],
+    "BTC": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "time_horizon": "1h",
+        "horizon_hours": 1,
+        "buy_rate": 109590.5,
+        "buy_time": "2025-10-31T04:32:00.103208",
+        "sell_rate": 109733.982208662,
+        "sell_time": "2025-10-31T05:32:00.103208",
+        "stop_loss": 109518.758895669,
+        "current_price": 109590.5,
+        "predicted_price": 109733.982208662,
+        "expected_return_pct": 0.13092577245472645,
+        "confidence": 0.95,
+        "risk_reward_ratio": 2.0,
+        "position_size": 0.012437948383199296,
+        "causal_factors": [
+          {
+            "feature": "Close",
+            "value": 109590.5,
+            "coefficient": 0.024967215449708778,
+            "importance": 0.024967215449708778,
+            "effect": 1.044440584123789
+          },
+          {
+            "feature": "Open",
+            "value": 109421.9921875,
+            "coefficient": -0.020343584943913244,
+            "importance": 0.020343584943913244,
+            "effect": -0.8433828125123775
+          },
+          {
+            "feature": "Low",
+            "value": 109186.0390625,
+            "coefficient": -0.004003279269848592,
+            "importance": 0.004003279269848592,
+            "effect": -0.16162786399130044
+          }
+        ],
+        "timestamp": "2025-10-31T04:32:00.103208"
+      },
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "time_horizon": "4h",
+        "horizon_hours": 4,
+        "buy_rate": 109590.5,
+        "buy_time": "2025-10-31T04:32:00.104111",
+        "sell_rate": 109719.63398779581,
+        "sell_time": "2025-10-31T08:32:00.104111",
+        "stop_loss": 109525.9330061021,
+        "current_price": 109590.5,
+        "predicted_price": 109719.63398779581,
+        "expected_return_pct": 0.11783319520926443,
+        "confidence": 0.95,
+        "risk_reward_ratio": 2.0000000000002256,
+        "position_size": 0.011194153544879367,
+        "causal_factors": [
+          {
+            "feature": "Close",
+            "value": 109590.5,
+            "coefficient": 0.024967215449708778,
+            "importance": 0.024967215449708778,
+            "effect": 1.044440584123789
+          },
+          {
+            "feature": "Open",
+            "value": 109421.9921875,
+            "coefficient": -0.020343584943913244,
+            "importance": 0.020343584943913244,
+            "effect": -0.8433828125123775
+          },
+          {
+            "feature": "Low",
+            "value": 109186.0390625,
+            "coefficient": -0.004003279269848592,
+            "importance": 0.004003279269848592,
+            "effect": -0.16162786399130044
+          }
+        ],
+        "timestamp": "2025-10-31T04:32:00.104111"
+      },
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "time_horizon": "24h",
+        "horizon_hours": 24,
+        "buy_rate": 109590.5,
+        "buy_time": "2025-10-31T04:32:00.105091",
+        "sell_rate": 109705.2857669296,
+        "sell_time": "2025-11-01T04:32:00.105091",
+        "stop_loss": 109533.10711653519,
+        "current_price": 109590.5,
+        "predicted_price": 109705.2857669296,
+        "expected_return_pct": 0.10474061796378913,
+        "confidence": 0.95,
+        "risk_reward_ratio": 1.9999999999997464,
+        "position_size": 0.009950358706559435,
+        "causal_factors": [
+          {
+            "feature": "Close",
+            "value": 109590.5,
+            "coefficient": 0.024967215449708778,
+            "importance": 0.024967215449708778,
+            "effect": 1.044440584123789
+          },
+          {
+            "feature": "Open",
+            "value": 109421.9921875,
+            "coefficient": -0.020343584943913244,
+            "importance": 0.020343584943913244,
+            "effect": -0.8433828125123775
+          },
+          {
+            "feature": "Low",
+            "value": 109186.0390625,
+            "coefficient": -0.004003279269848592,
+            "importance": 0.004003279269848592,
+            "effect": -0.16162786399130044
+          }
+        ],
+        "timestamp": "2025-10-31T04:32:00.105091"
+      }
+    ]
+  }
+}
